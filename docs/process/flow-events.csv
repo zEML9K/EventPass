@@ -10,14 +10,14 @@
 2026-11-27 22:04,#22 Аналіз покриття коду та тест неперевірених гілок,In review,Done,Учасник 4,PR #22 merged
 2026-11-27 22:05,Клієнтська перевірка та метрики потоку,Todo,In progress,Учасник 4,http://localhost:5173
 2026-11-27 22:15,Клієнтська перевірка та метрики потоку,In progress,Done,Учасник 4,docs/process/flow-events.csv
-2026-12-03 17:05,#23 Профіль якості та діаграма компонентів GET /api/events,Todo,In progress,Лобуренко Вікторія,docs/quality/profile.md
+2026-12-03 17:05,#23 Профіль якості та діаграма компонентів GET /api/events,Todo,In progress,Лобуренко Вікторія,docs/images/component-diagram.png
 2026-12-03 17:10,#24 Статичний аналіз коду в SonarQube та усунення S6966,Todo,In progress,Компанієць Артем,http://localhost:9000/dashboard?id=eventpass
 2026-12-03 17:16,#24 Статичний аналіз коду в SonarQube та усунення S6966,In progress,In review,Компанієць Артем,гілка fix/sonarqube-s6966 / коміт 08da2cc
-2026-12-03 17:20,#23 Профіль якості та діаграма компонентів GET /api/events,In progress,In review,Лобуренко Вікторія,docs/images/component-diagram.png
+2026-12-03 17:20,#23 Профіль якості та діаграма компонентів GET /api/events,In progress,In review,Мельник Олександр,docs/quality/profile.md
 2026-12-03 17:24,#24 Статичний аналіз коду в SonarQube та усунення S6966,In review,Done,Коляда Анастасія,docs/quality/evidence/static-results.md
-2026-12-03 17:26,#23 Профіль якості та діаграма компонентів GET /api/events,In review,Done,Мельник Олександр,PR merged
-2026-12-03 17:28,#25 Навантажувальна перевірка GET /api/events у JMeter,Todo,In progress,Лобуренко Вікторія,docs/quality/jmeter/events-load.jmx
-2026-12-03 17:32,#25 Навантажувальна перевірка GET /api/events у JMeter,In progress,In review,Коляда Анастасія,events-run1.jtl та events-run2.jtl
-2026-12-03 17:35,#25 Навантажувальна перевірка GET /api/events у JMeter,In review,Done,Мельник Олександр,docs/quality/profile.md
-2026-12-03 17:36,#26 Регресійна перевірка та випуск кандидата v2.1.0-rc.2,Todo,In progress,Мельник Олександр,dotnet test (46/46)
-2026-12-03 17:40,#26 Регресійна перевірка та випуск кандидата v2.1.0-rc.2,In progress,Done,Мельник Олександр,тег v2.1.0-rc.2
+2026-12-03 17:26,#23 Профіль якості та діаграма компонентів GET /api/events,In review,Done,Коляда Анастасія,PR merged
+2026-12-03 17:28,#25 Навантажувальна перевірка GET /api/events у JMeter,Todo,In progress,Лобуренко Вікторія,events-load.jmx та events-run1.jtl
+2026-12-03 17:32,#25 Навантажувальна перевірка GET /api/events у JMeter,In progress,In review,Мельник Олександр,повторний прогін events-run2.jtl
+2026-12-03 17:35,#25 Навантажувальна перевірка GET /api/events у JMeter,In review,Done,Коляда Анастасія,docs/quality/profile.md
+2026-12-03 17:36,#26 Регресійна перевірка Канбан-потік та випуск v2.1.0-rc.2,Todo,In progress,Коляда Анастасія,dotnet test (46/46) та GitHub Actions
+2026-12-03 17:40,#26 Регресійна перевірка Канбан-потік та випуск v2.1.0-rc.2,In progress,Done,Коляда Анастасія,flow-events.csv та тег v2.1.0-rc.2
