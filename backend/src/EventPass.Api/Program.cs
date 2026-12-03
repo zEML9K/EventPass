@@ -41,6 +41,6 @@ app.MapEventEndpoints();
 app.MapAuthEndpoints();
 app.MapBookingEndpoints();
 
-app.Run();
+await app.RunAsync();
 
 public partial class Program { }
