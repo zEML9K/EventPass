@@ -13,10 +13,11 @@ Windows, .NET 10 Runtime, Node.js, Docker Desktop.
 
 ## Запуск (з папки розпакованого архіву)
 1. docker compose up -d
-2. Термінал 1: dotnet server\EventPass.Api.dll --urls http://127.0.0.1:5080
-3. Термінал 2: npx http-server client -p 5173 -P http://127.0.0.1:5080 -c-1
+2. Термінал 1: cd server, потім dotnet EventPass.Api.dll --urls http://127.0.0.1:5080 (запускати саме з папки server)
+3. Термінал 2 (з папки архіву): npx http-server client -p 5173 -P http://127.0.0.1:5080 -c-1
 4. Відкрити http://127.0.0.1:5173
 
 ## Відомі обмеження
 Локальний запуск на одному комп'ютері.
+
 
